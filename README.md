@@ -2,7 +2,7 @@
 - 👀 I’m interested in Python,c++,open source projects,web developement.
 - 🌱 I’m currently learning DSA,React,soft skills.
 - 💞️ I’m looking to collaborate on open source projects.
-- 📫 How to reach me on email chatesakshi10@gmai.com
+- 📫 How to reach me on email chatesakshi10@gmail.com
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: "I write perfect code that works .....eventually !!! "
 
