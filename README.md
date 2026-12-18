@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on open source projects.
 - 📫 How to reach me on email chatesakshi10@gmail.com
 - 😄 Pronouns: she/her
-- ⚡ Fun fact: "I write perfect code that works .....eventually !!! "
+- ⚡ Fun fact: "VIBE TOH HAI...CODING MAI!! "
 
 <!---
 chatesakshi10/chatesakshi10 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
